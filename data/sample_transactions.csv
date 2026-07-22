@@ -1,0 +1,26 @@
+description,amount,merchant_category,benefit_category
+"Hotel booking cancelled due to weather delay",250,Travel,Travel Delay Coverage
+"Flight ticket cancelled by airline",480,Travel,Travel Delay Coverage
+"Connecting flight missed due to airline delay",300,Travel,Travel Delay Coverage
+"Resort stay disrupted by hurricane warning",600,Travel,Travel Delay Coverage
+"International flight rebooked after cancellation",750,Travel,Travel Delay Coverage
+"New laptop purchased from electronics store",1200,Electronics,Extended Warranty
+"Smartphone bought online",800,Electronics,Extended Warranty
+"Television purchased for home",950,Electronics,Extended Warranty
+"Gaming console bought as gift",500,Electronics,Extended Warranty
+"Washing machine purchased",700,Electronics,Extended Warranty
+"Bought a jacket but store refused return",90,Retail,Return Protection
+"Shoes purchased online, retailer denied refund",120,Retail,Return Protection
+"Bought a watch, store has no return policy",200,Retail,Return Protection
+"Purchased headphones, seller refused exchange",60,Retail,Return Protection
+"Bought a blender, no return accepted by shop",45,Retail,Return Protection
+"Wallet stolen within 60 days of purchase",70,Retail,Purchase Protection
+"New backpack damaged within warranty period",55,Retail,Purchase Protection
+"Bicycle stolen shortly after buying",300,Retail,Purchase Protection
+"Camera damaged accidentally after purchase",400,Electronics,Purchase Protection
+"Sunglasses lost within protection window",80,Retail,Purchase Protection
+"Rental car damaged during trip",350,Travel,Rental Car Insurance
+"Car rental accident during vacation",500,Travel,Rental Car Insurance
+"Rented vehicle scratched during travel",200,Travel,Rental Car Insurance
+"Hire car damaged in parking lot",150,Travel,Rental Car Insurance
+"Rental car windshield cracked on trip",100,Travel,Rental Car Insurance
